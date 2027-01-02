@@ -64,23 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Koru Kids is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by atomico) and added to the network as a stub for full-pipeline profiling.
+Koru Kids is a UK childcare company, based in London, that helps families find and hire a vetted nanny (after-school, part-time and full-day nannies, including nursery pick-up) and then runs the employment admin for them: contract, employer registration with HMRC, payroll, PAYE, pension, holiday and sick pay. The family remains the nanny's employer. Koru Kids publishes an llms.txt and advertises a read-only, no-sign-in MCP server at https://www.korukids.co.uk/mcp that returns local, anonymised statistics about nannies and families near a UK postcode. Backed by Atomico.
 
-**Areas:** Company
+**Areas:** Company · Childcare · Nannies · Payroll · Marketplace · United Kingdom · MCP
 
 ## Koru Kids on APIs.io
 
 Everything profiled for Koru Kids is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/koru-kids/](https://apis.io/providers/koru-kids/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Koru Kids MCP Server](https://apis.io/apis/koru-kids/koru-kids-mcp-server/) — Read-only, no-sign-in remote MCP server (Streamable HTTP, JSON-RPC) advertised in the Koru Kids llms.txt. It exposes two tools, local_nanny_stats (how many…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [local_family_stats input](https://apis.io/schemas/koru-kids/koru-kids-local-family-stats-input/)
+- [local_nanny_stats input](https://apis.io/schemas/koru-kids/koru-kids-local-nanny-stats-input/)
+
+#### Examples (1)
+
+Example requests and responses.
+
+- [Koru Kids Mcp Tools List Response](https://apis.io/examples/koru-kids/koru-kids-mcp-tools-list-response/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Koru Kids Authentication](https://apis.io/security/koru-kids/koru-kids-authentication/)
+- [Koru Kids Domain Security](https://apis.io/security/koru-kids/koru-kids-domain-security/)
+- [Koru Kids Vulnerability Disclosure](https://apis.io/security/koru-kids/koru-kids-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Koru Kids Plans Pricing](https://apis.io/plans/koru-kids/koru-kids-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Koru Kids Rate Limits](https://apis.io/rate-limits/koru-kids/koru-kids-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.korukids.co.uk/)
+- [Pricing](https://www.korukids.co.uk/find-childcare/part-time-nannies/price)
+- [Sign up](https://www.korukids.co.uk/after-school/start-apply/)
+- [Support](https://intercom.help/korukids/)
+- [Blog](https://www.korukids.co.uk/blog)
+- [Security](https://www.korukids.co.uk/privacy-policy/)
+- [Terms of service](https://www.korukids.co.uk/terms-and-conditions)
+- [Privacy policy](https://www.korukids.co.uk/privacy-policy)
+- [GitHub](https://github.com/korukids)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/koru-kids/](https://apis.io/providers/koru-kids/).
+**Kin Score 35.6** — thin · rubric 0.47.0 · scored 2027-01-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 22.1 |
+| Contract governance | 16.4 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 18.6 |
+| Access clarity | 61.7 |
+
+**Agent readiness 18.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 32.0** — Employment & Payroll
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/koru-kids/](https://apis.io/providers/koru-kids/).
 
 ## How this profile is made
 
